@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="頭痛発作を抱えながら働く不安への支援を考える、キャリアコンサルタント向け勉強会のご案内ページ。">
+<meta name="description" content="頭痛発作を抱えながら働く不安への支援を考える、キャリアコンサルタントを中心に、誰もが活躍できる環境づくりを考える勉強会のご案内ページ。">
 <title>頭痛と仕事の勉強会｜募集ページ</title>
 <style>
 :root{color-scheme:light;--ink:#1d352b;--muted:#415b4c;--canvas:#faf8f0;--cream:#fffdf6;--deep:#173d30;--deep2:#0e2f25;--mint:#dbeabb;--green:#286047;--line:#ced9c8;--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Noto Serif JP",serif;--sans:"Hiragino Sans","Yu Gothic","Meiryo","Noto Sans CJK JP",system-ui,sans-serif}
@@ -52,9 +52,6 @@ footer{padding:1.3rem 0 2rem;color:var(--muted);font-size:.87rem}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .program-lead{max-width:51rem;margin:-.3rem 0 1.4rem;color:var(--muted)}
 .program-grid article p+p{margin-top:.6rem}
-.flow{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .8rem;padding:0;list-style:none;font-size:.82rem;font-weight:700;color:var(--deep2)}
-.flow li{background:var(--mint);border-radius:2rem;padding:.12rem .7rem}
-.flow li+li::before{content:"→ ";color:var(--green)}
 .sources{max-width:52rem;margin-top:1rem;border:1px solid var(--line);border-radius:1rem .25rem 1rem .25rem;background:var(--cream)}
 .sources summary{cursor:pointer;list-style:none;padding:.8rem 1.1rem;font-weight:750;color:var(--green);display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px}
 .sources summary::-webkit-details-marker{display:none}
@@ -68,32 +65,135 @@ footer{padding:1.3rem 0 2rem;color:var(--muted);font-size:.87rem}
 .sources-body a{color:var(--green);text-decoration:underline;word-break:break-all}
 .sources-body .note{margin-top:.45rem;color:var(--muted);background:#edf2e6;border-radius:.5rem;padding:.55rem .75rem}
 .sources-body .caution{margin-top:1rem;color:var(--muted)}
+
+ /* v15 — calm, editorial hero and reading rhythm. */
+ .hero{padding:clamp(3.6rem,7.3vw,6.3rem) 0 2.2rem;min-height:clamp(35rem,49vw,42rem);display:flex;align-items:center;background:#0e2f25}
+ .hero::before{inset:0 0 0 25%;z-index:-2;background:url("assets/green-lightup-hero.webp") 62% center/cover no-repeat;mask-image:none;opacity:0.84}
+ .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#0e2f25 0%,#0e2f25f7 25%,#0e2f25ca 43%,#0e2f2570 60%,#0e2f2527 100%),linear-gradient(0deg,#0d2c24dc 0%,transparent 34%)}
+ .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(1rem,4vw,3.8rem);align-items:stretch;width:min(calc(100% - 4rem),72rem)}
+ .hero-copy{padding-bottom:1rem;align-self:center;min-width:0}
+ .day-mark{font-size:.93rem;color:#edf6d7;font-weight:750;letter-spacing:.075em;display:inline-flex;align-items:center;gap:.55rem;padding:.48rem .8rem;border:1px solid #dbeab969;border-radius:2rem;background:#173d3090;margin-bottom:1.65rem}
+ .day-mark span{width:.62rem;height:.62rem;background:#a7db85;border-radius:50%;box-shadow:0 0 12px #a7db8580;display:inline-block}
+ .kicker{display:table;margin-bottom:0;font-size:.85rem;color:#e0edc0}
+ .hero h1{font-size:clamp(2.85rem,5.4vw,5.1rem);margin:.7rem 0 1rem;letter-spacing:.05em;text-wrap:balance}
+ .hero .theme{font-size:clamp(1.07rem,1.8vw,1.25rem);color:#f0f3e5;line-height:1.65}
+ .theme+p,.day-connection{color:#e1ead9;max-width:31rem;font-size:.96rem;line-height:1.85}
+ .day-connection{margin-top:.45rem}
+ .meta{font-size:.87rem;line-height:1.8;margin-top:1.4rem}
+ .review{padding:.75rem 1.35rem;margin-top:1.25rem;min-height:48px;box-shadow:0 7px 20px #061b1340}
+ .hero-aside{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;min-height:29rem;gap:.65rem}
+ .hero-card{background:linear-gradient(125deg,#102c24ed,#173d30cf);border:1px solid #d8ebba66;border-radius:1.4rem .25rem 1.4rem .25rem;color:#fffdf6;max-width:28rem;padding:clamp(1.15rem,2.3vw,1.65rem);backdrop-filter:blur(7px);box-shadow:0 14px 40px #06171045}
+ .hero-card .eyebrow{color:#dbeabb;font-size:.76rem;letter-spacing:.12em}
+ .hero-card .lead{font-size:clamp(1.15rem,1.8vw,1.55rem);line-height:1.55;margin:.5rem 0 .7rem}
+ .hero-card p:last-child{color:#e6ecdc;font-size:.89rem;line-height:1.8}
+ .hero-credit{color:#edf1df;font-size:.72rem;text-align:right;line-height:1.65;text-shadow:0 1px 5px #061c15}
+ .hero-credit a{text-underline-offset:3px}
+ section[aria-labelledby="video-title"] .wrap{max-width:52rem}
+ .video{margin-top:1.4rem}
+ .sources{margin-top:1.15rem;box-shadow:0 5px 18px #1d352b0a}
+ .sources summary:hover{background:#edf2e6;border-radius:1rem .25rem 1rem .25rem}
+ .program-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+ .program-grid article{padding:clamp(1.4rem,3vw,2rem);box-shadow:0 8px 24px #1d352b08;border-top:3px solid #87aa82}
+ .program-grid h3{font-family:var(--serif);font-weight:700;font-size:clamp(1.2rem,2.2vw,1.52rem);line-height:1.55}
+ .program-grid .eyebrow{font-size:.78rem}
+ .program-grid article:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.35fr;column-gap:2rem;align-items:center;border-top:1px solid var(--line);border-left:3px solid #87aa82}
+ .program-grid article:last-child .eyebrow{grid-column:1;grid-row:1;margin-bottom:.38rem}
+ .program-grid article:last-child h3{grid-column:1;grid-row:2;margin:0}
+ .program-grid article:last-child>p:last-child{grid-column:2;grid-row:1/3;margin:0}
+ @media(max-width:900px){
+   .hero{min-height:0}
+   .hero-grid{width:min(calc(100% - 3rem),72rem);gap:1.2rem}
+   .hero-aside{min-height:25rem}
+   .hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem)}
+ }
+ @media(max-width:780px){
+   .hero{display:block;padding:2.5rem 0 1.35rem}
+   .hero::before{inset:0;background-position:54% center;opacity:.62}
+   .hero::after{background:linear-gradient(180deg,#0e2f25ed 0%,#0e2f25c7 22%,#0e2f2593 46%,#0e2f25a3 70%,#0d2c24ed 100%),linear-gradient(90deg,#0e2f25a0,transparent 80%)}
+   .hero-grid{width:calc(100% - 2rem);grid-template-columns:minmax(0,1fr);gap:.45rem}
+   .day-mark{font-size:.83rem;margin-bottom:1.15rem}
+   .hero-copy{padding-bottom:0}
+   .hero h1{font-size:clamp(2.5rem,10vw,4.1rem);margin:.7rem 0 .85rem}
+   .hero-aside{min-height:0;align-items:stretch;padding-top:1.3rem}
+   .hero-card{max-width:none;background:#102f26e3}
+   .hero-credit{font-size:.69rem}
+   .program-grid{grid-template-columns:minmax(0,1fr)}
+   .program-grid article:last-child{display:block}
+   .program-grid article:last-child h3{margin:0 0 .65rem}
+   .hero .meta{max-width:26rem}
+ }
+ @media print{
+   .hero{min-height:0;display:block;background:#fff;color:#172b28;padding:1rem 0}
+   .hero::before,.hero::after{display:none}
+   .hero-copy,.hero-aside{min-height:0}
+   .hero-grid{width:100%;gap:1rem}
+   .hero-card{background:#fff;color:#172b28;border:1px solid #ced9c8;box-shadow:none}
+   .hero p,.hero .theme,.hero-card .eyebrow,.hero-card p:last-child,.hero-credit{color:#172b28;text-shadow:none}
+   .day-mark{background:#fff;border:1px solid #ced9c8}
+ }
+
+
+.declaration{margin-top:1.65rem;padding:1.15rem 1.35rem;background:#edf2e6;border:1px solid #ced9c8;border-radius:.85rem .25rem .85rem .25rem;line-height:1.75}
+.declaration p{font-size:.91rem;color:var(--muted);margin:.3rem 0 .55rem}
+.declaration a{display:inline-block;color:var(--green);font-weight:750;text-underline-offset:.22em;text-decoration-thickness:1px}
+.declaration a:hover{color:var(--deep2)}
+
+
+.reference-video{border-top:1px solid #ced9c8;margin-top:1rem;padding-top:.75rem}
+.reference-video p{font-size:.78rem;font-weight:750;color:var(--muted);margin:0 0 .38rem}
+.reference-video a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px}
+.play-symbol{display:inline-flex;align-items:center;justify-content:center;width:1.65rem;height:1.65rem;border-radius:50%;background:#286047;color:#fff;font-size:.82rem;flex:none;padding-left:.1rem}
+
+
+/* Event meta and two companion videos. */
+.event-meta{display:flex;flex-direction:column;gap:.22rem;line-height:1.75;font-size:1rem}
+.event-date{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.8rem;row-gap:.1rem}
+.event-date time,.event-time{white-space:nowrap;display:inline-block}
+.event-venue{display:block}
+.venue-link{text-decoration:underline;text-underline-offset:.2em;font-weight:750}
+.venue-address{display:block;font-size:.85rem;color:var(--muted)}
+.hero .venue-link{color:#e4efc9}
+.details .venue-link{color:var(--green)}
+section[aria-labelledby="video-title"] .wrap{max-width:68rem}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:1.1rem}
+.video-card{padding:clamp(1rem,2.4vw,1.5rem);min-width:0;background:var(--cream);border:1px solid var(--line);border-radius:1rem .25rem 1rem .25rem}
+.video-card h3{font-family:var(--serif);font-size:clamp(1.1rem,2.2vw,1.5rem);margin:.3rem 0 .8rem;line-height:1.5}
+.video-card .duration{font:normal .9rem/1.5 var(--sans);color:var(--muted)}
+.video-card .video{margin-top:.7rem;max-width:none;border-radius:.6rem}
+.video-card .watch-link{font-size:.84rem;margin-top:.6rem;text-align:right}
+.watch-link a{color:var(--green);text-underline-offset:.2em}
+.video-card .sources{max-width:none;margin-top:.7rem}
+@media(max-width:780px){.video-grid{grid-template-columns:minmax(0,1fr)}.event-date{column-gap:.65rem}.hero .event-meta{font-size:.92rem;max-width:none}}
+@media(max-width:420px){.event-date{display:flex;flex-direction:column;align-items:flex-start;gap:0}}
+
+/* v20: two separate video sections, with the purpose between them. */
+.video-section .wrap,section.video-section[aria-labelledby="video-title"] .wrap{max-width:51rem}
+.video-section h2 .duration{font:normal 1rem/1.6 var(--sans);color:var(--muted);white-space:nowrap}
+.video-section .video-card{padding:clamp(.8rem,2vw,1.3rem)}
+.video-section .video-card .video{margin-top:0}
+.advocacy-section{background:#f1f4e9}
 </style>
 </head>
 <body>
 <div class="draft">募集ページ案・公開前の確認用</div>
 <header class="hero"><div class="wrap hero-grid">
-<div><p class="kicker">キャリアコンサルタントを中心とした勉強会</p>
+<div class="hero-copy"><p class="day-mark"><span></span> 2月22日は「頭痛の日」</p><p class="kicker">キャリアコンサルタントを中心とした勉強会</p>
 <h1>頭痛と仕事の<br>勉強会</h1>
 <p class="theme">頭痛発作を抱えながら働く不安への支援</p>
-<p>参加者同士で学び合い、情報を交換する対話中心の勉強会です。</p>
-<p class="meta"><time datetime="2027-02-21">2027年2月21日（日）</time> ／ 13:30〜15:30（約2時間） ／ 会場：ナレッジサロン</p>
+<p>参加者同士で学び合い、情報を交換する対話中心の勉強会です。</p><p class="day-connection">「頭痛の日」の前日に、頭痛を抱えながら働く人への支援を一緒に考えませんか。</p>
+<div class="meta event-meta"><div class="event-date"><time datetime="2027-02-21">2027年2月21日（日）</time><span class="event-time">13:30〜15:30（約2時間）</span></div><p class="event-venue">会場：<a href="https://kc-i.jp/facilities/business/knowledge-salon/" target="_blank" rel="noopener noreferrer" class="venue-link">ナレッジサロン <span aria-hidden="true">↗</span></a></p></div>
 <a class="review" href="#signup">開催・申込のご案内</a></div>
-<div class="hero-card">
+<div class="hero-aside"><div class="hero-card">
 <p class="eyebrow">この会で考えたいこと</p>
-<p class="lead">「やってみたい仕事だけれど、当日に発作が起きたらどうしよう」</p>
+<p class="lead">「やってみたい仕事だけれど、発作が起きたらどうしよう」</p>
 <p>そんな不安があるとき、本人が望む役割に挑戦したり、続けたりできるように、どんな支え方があるでしょうか。</p>
-</div></div></header>
+</div><p class="hero-credit">グリーンライトアップをイメージしたイラスト<br><a href="https://www.jhsnet.net/pdf/headache_day_2026.pdf" target="_blank" rel="noopener noreferrer">頭痛の日の取り組み（日本頭痛学会）</a></p></div></div></header>
 <main>
-<section class="content"><div class="wrap intro">
-<p class="eyebrow">開催の趣旨</p><h2>動画や事例を手がかりに、<br>立場の違う人と一緒に考える。</h2>
-<p>動画や職場の事例などを元に、参加者の皆さんと一緒に、仕事への影響やそれぞれの立場でできる支援を考えます。</p>
-<p>発作が起きたときの対処だけでなく、発作への不安から、予定を入れたり役割を引き受けたりすることをためらう場面にも目を向けます。</p>
-<p>片頭痛などを抱えながら働く人が、自分らしく力を発揮できる職場を目指して、必要な支援について考えます。本人の希望に耳を傾け、職場や専門職とどのように連携できるのか、皆さんと一緒に考えていきます。</p>
-</div></section>
-<section class="content" aria-labelledby="video-title"><div class="wrap">
-<p class="eyebrow">導入動画</p><h2 id="video-title">まずは動画でご覧ください（約2分）</h2>
+<section class="content video-section" aria-labelledby="video-title"><div class="wrap">
+<p class="eyebrow">導入動画</p><h2 id="video-title">頭痛と仕事 <span class="duration">（約2分）</span></h2>
+<article class="video-card">
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yeX63-GM-Bc" title="頭痛と仕事の勉強会 導入動画" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="watch-link"><a href="https://www.youtube.com/watch?v=yeX63-GM-Bc" target="_blank" rel="noopener noreferrer">YouTubeで見る <span aria-hidden="true">↗</span></a></p>
 <details class="sources"><summary>動画の出典・参考資料を確認する</summary><div class="sources-body">
 <h3>1．片頭痛による経済損失</h3>
 <ul>
@@ -112,25 +212,39 @@ footer{padding:1.3rem 0 2rem;color:var(--muted);font-size:.87rem}
 <li>日本イーライリリー「ヘンズツウかるた」監修医師コメント<br><a href="https://www.lilly.com/jp/henzutsu-karuta/" target="_blank" rel="noopener noreferrer">https://www.lilly.com/jp/henzutsu-karuta/</a></li>
 </ul>
 <p class="caution">動画中の人物や具体的な場面は、理解を深めるための架空のイメージです。</p>
-</div></details>
+</div></details></article>
+</div></section>
+<section class="content"><div class="wrap intro">
+<p class="eyebrow">開催の趣旨</p><h2>動画や事例を手がかりに、<br>立場の違う人と一緒に考える。</h2>
+<p>頭痛は、多くの人が経験する身近な症状です。だからこそ、自分自身の経験を基準に、相手のつらさや仕事への影響を軽く捉えてしまうことがあるのではないでしょうか。</p>
+<p>2026年11月に大阪で開催されたGPACH Summit Osaka 2026に関わり、患者と支援者の対話に触れたことが、この勉強会を企画するきっかけとなりました。キャリアコンサルタントも、発作時のつらさだけでなく、発作への不安から仕事や役割を引き受けることをためらう人がいることを知っておきたいものです。</p>
+<p>動画や職場の事例を手がかりに、本人の希望に耳を傾け、誰もが自分らしく力を発揮できる環境づくりに向けて、どのような支援や連携ができるのか、参加者の皆さんと一緒に考えます。</p>
+<aside class="declaration"><span class="eyebrow">関連資料</span><p>2026年11月7日に採択された宣言です。</p><a href="https://www.gpach-hmsj2026.net/osaka_declaration.html" target="_blank" rel="noopener noreferrer">大阪頭痛宣言2026（公式ページ） <span aria-hidden="true">↗</span></a></aside>
+</div></section>
+<section class="content video-section advocacy-section" aria-labelledby="advocacy-title"><div class="wrap">
+<p class="eyebrow">参考動画</p><h2 id="advocacy-title">頭痛アドボカシー</h2>
+<article class="video-card">
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/OwvLoW4Lj2o" title="頭痛アドボカシー 参考動画" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="watch-link"><a href="https://youtu.be/OwvLoW4Lj2o?si=Giqa1ipxD8udnBkY" target="_blank" rel="noopener noreferrer">YouTubeで見る <span aria-hidden="true">↗</span></a></p>
+</article>
 </div></section>
 <section class="content" aria-labelledby="program-title"><div class="wrap">
 <p class="eyebrow">プログラム（予定）</p><h2 id="program-title">当日、一緒に考えること</h2>
-<p class="program-lead">講義を聞く会ではなく、短い情報提供をきっかけに、参加者同士で事例を共有し、対話しながら学び合う勉強会です。第1部・第2部とも「知る→考える→共有する」の流れで進めます。個人ワークはありません。</p>
+<p class="program-lead">講義を聞く会ではなく、短い情報提供をきっかけに、参加者同士で事例を共有し、対話しながら学び合う勉強会です。個人ワークはありません。</p>
 <div class="program-grid">
-<article><p class="eyebrow">第1部</p><h3>頭痛が仕事やキャリアに与える影響を知る</h3><ul class="flow" aria-label="進め方"><li>知る</li><li>考える</li><li>共有する</li></ul><p>日本頭痛学会が公開している動画や調査データ、Facebookなどから集めた当事者の声を手がかりに、頭痛が仕事に与える影響を知ります。</p><p>発作による仕事への支障だけでなく、発作への不安から昇進・昇格や新しい役割への挑戦をためらう場面にも目を向けます。自分や周囲で見聞きした事例を共有し、どのような困りごとに気づくことができるかを話し合います。</p></article>
-<article><p class="eyebrow">第2部</p><h3>力を発揮し続けるための支援を考える</h3><ul class="flow" aria-label="進め方"><li>知る</li><li>考える</li><li>共有する</li></ul><p>富士通グループの取り組みなどの職場事例や、治療と仕事の両立を支える制度、環境整備の事例を紹介します。</p><p>「休むか働くか」の二択ではなく、休息して再び活動に戻るという選択肢も含め、参加者自身が見聞きした支援事例を共有します。本人の希望を尊重しながら、職場への働きかけや専門職との連携など、キャリアコンサルタントとしてできる支援を一緒に考えます。</p></article>
+<article><p class="eyebrow">第1部</p><h3>頭痛が仕事やキャリアに与える影響を知る</h3><p>日本頭痛学会が公開している動画や調査データ、Facebookなどから集めた当事者の声を手がかりに、頭痛が仕事に与える影響を知ります。</p><p>発作による仕事への支障だけでなく、発作への不安から昇進・昇格や新しい役割への挑戦をためらう場面にも目を向けます。自分や周囲で見聞きした事例を共有し、どのような困りごとに気づくことができるかを話し合います。</p></article>
+<article><p class="eyebrow">第2部</p><h3>力を発揮し続けるための支援を考える</h3><p>富士通グループの取り組みなどの職場事例や、治療と仕事の両立を支える制度、環境整備の事例を紹介します。</p><p>「休むか働くか」の二択ではなく、休息して再び活動に戻るという選択肢も含め、参加者自身が見聞きした支援事例を共有します。本人の希望を尊重しながら、職場への働きかけや専門職との連携など、キャリアコンサルタントとしてできる支援を一緒に考えます。</p></article>
 <article><p class="eyebrow">振り返り</p><h3>学びを共有し、持ち帰る</h3><p>グループでの振り返りや情報交換を通じて、新たな気づきや、それぞれの立場で取り組めることを共有します。</p></article>
 </div></div></section>
 <section class="content" aria-labelledby="details-title"><div class="wrap details">
-<div><p class="eyebrow">開催概要案</p><h2 id="details-title">対象と開催情報</h2><p>キャリアコンサルタントを中心に、仕事と治療の両立支援に関心のある方を想定しています。ご自身の頭痛や治療経験を必ず話す必要はありません。</p></div>
+<div><p class="eyebrow">開催概要案</p><h2 id="details-title">対象と開催情報</h2><p>キャリアコンサルタントを中心に、誰もが力を発揮し、活躍できる環境づくりに関心のある方を対象としています。ご自身の頭痛や治療経験を必ず話す必要はありません。</p></div>
 <dl>
 <div><dt>日程</dt><dd>2027年2月21日（日）</dd></div>
 <div><dt>時間</dt><dd>13:30〜15:30（約2時間）</dd></div>
-<div><dt>会場</dt><dd>ナレッジサロン</dd></div>
+<div><dt>会場</dt><dd><a href="https://kc-i.jp/facilities/business/knowledge-salon/" target="_blank" rel="noopener noreferrer" class="venue-link">ナレッジサロン <span aria-hidden="true">↗</span></a><span class="venue-address">グランフロント大阪 北館7F</span></dd></div>
 <div><dt>参加費</dt><dd>無料</dd></div>
 <div><dt>定員</dt><dd>20名</dd></div>
-<div><dt>主催</dt><dd>キャリアコンサルタント 安西麻紀</dd></div>
+<div><dt>主催</dt><dd>キャリアコンサルタント 安西麻紀（JCDA会員）</dd></div>
 <div><dt>協力</dt><dd>株式会社Qureas 代表取締役 南出佳美</dd></div>
 <div><dt>参加ポイント</dt><dd>CDA会員向けの勉強会参加ポイントを申請します。CDA会員の方は、申込時にCDA番号を回答してください。</dd></div>
 </dl></div></section>
