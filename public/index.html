@@ -36,7 +36,7 @@ section[aria-labelledby="program-title"]{background:#edf2e6}
 .program-grid article{counter-increment:step;border:1px solid var(--line);border-radius:1rem .25rem 1rem .25rem;padding:clamp(1.1rem,2.6vw,1.8rem);background:var(--cream)}
 .program-grid p,.muted{color:var(--muted)}
 .program-grid .eyebrow{display:flex;align-items:center;gap:.65rem;color:var(--green);margin-bottom:.7rem}
-.program-grid .eyebrow::before{content:"0" counter(step);font:600 1.35rem/1 Georgia,serif;letter-spacing:.04em}
+.program-grid .eyebrow::before{content:none}
 .details{display:grid;grid-template-columns:.88fr 1.12fr;align-items:start;gap:clamp(1.3rem,5vw,5rem)}
 dl{border-top:1px solid var(--line)}dl div{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:.8rem;padding:.7rem .15rem;border-bottom:1px solid var(--line)}dt{font-weight:750;color:var(--green)}
 #signup{scroll-margin-top:1rem;background:#e2ebdc}
@@ -50,6 +50,24 @@ footer{padding:1.3rem 0 2rem;color:var(--muted);font-size:.87rem}
 @media print{.hero,.hero-card,section[aria-labelledby="program-title"],#signup{background:#fff;color:#172b28;box-shadow:none}.hero p,.hero-card p:last-child,.hero-card .eyebrow{color:#172b28}.hero::before,.review{display:none}}
 .video{position:relative;aspect-ratio:16/9;width:100%;max-width:52rem;margin-top:1.2rem;border-radius:1rem .25rem 1rem .25rem;overflow:hidden;box-shadow:0 12px 32px #081f1930;background:#000}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.program-lead{max-width:51rem;margin:-.3rem 0 1.4rem;color:var(--muted)}
+.program-grid article p+p{margin-top:.6rem}
+.flow{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .8rem;padding:0;list-style:none;font-size:.82rem;font-weight:700;color:var(--deep2)}
+.flow li{background:var(--mint);border-radius:2rem;padding:.12rem .7rem}
+.flow li+li::before{content:"→ ";color:var(--green)}
+.sources{max-width:52rem;margin-top:1rem;border:1px solid var(--line);border-radius:1rem .25rem 1rem .25rem;background:var(--cream)}
+.sources summary{cursor:pointer;list-style:none;padding:.8rem 1.1rem;font-weight:750;color:var(--green);display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary::after{content:"＋";font-size:1.2em}
+.sources[open] summary::after{content:"－"}
+.sources summary:focus-visible{outline:3px solid #bc773d;outline-offset:2px}
+.sources-body{padding:0 1.1rem 1.1rem;font-size:.92rem;border-top:1px solid var(--line)}
+.sources-body h3{font-size:1rem;margin:1rem 0 .4rem;color:var(--deep2)}
+.sources-body ul{margin:0;padding-left:1.2rem}
+.sources-body li{margin:.3rem 0}
+.sources-body a{color:var(--green);text-decoration:underline;word-break:break-all}
+.sources-body .note{margin-top:.45rem;color:var(--muted);background:#edf2e6;border-radius:.5rem;padding:.55rem .75rem}
+.sources-body .caution{margin-top:1rem;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -76,13 +94,33 @@ footer{padding:1.3rem 0 2rem;color:var(--muted);font-size:.87rem}
 <section class="content" aria-labelledby="video-title"><div class="wrap">
 <p class="eyebrow">導入動画</p><h2 id="video-title">まずは動画でご覧ください（約2分）</h2>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yeX63-GM-Bc" title="頭痛と仕事の勉強会 導入動画" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<details class="sources"><summary>動画の出典・参考資料を確認する</summary><div class="sources-body">
+<h3>1．片頭痛による経済損失</h3>
+<ul>
+<li>日本頭痛学会等監修『頭痛の診療ガイドライン2021』CQ II-1-9（p.113–114）<br><a href="https://jhsnet.net/pdf/guideline_2021.pdf#page=129" target="_blank" rel="noopener noreferrer">https://jhsnet.net/pdf/guideline_2021.pdf#page=129</a></li>
+<li>原著論文：Shimizu et al., The Journal of Headache and Pain, 2021;22:29<br><a href="https://doi.org/10.1186/s10194-021-01243-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s10194-021-01243-5</a></li>
+<li>日本イーライリリーの2023年10月5日発表資料（p.2、注4）<br><a href="https://mediaroom.lilly.com/PDFFiles/2023/23-26_co.jp.pdf#page=2" target="_blank" rel="noopener noreferrer">https://mediaroom.lilly.com/PDFFiles/2023/23-26_co.jp.pdf#page=2</a></li>
+</ul>
+<p class="note">補足：2018年の国内IT企業の就労者2,458人を対象とした調査（片頭痛群328人）をもとにした日本全体の年間推計です。算定方法によって約3,600億円（MIDAS）、約2兆3,000億円（WPAI）と異なります。実際に発生した損失額を測定したものではありません。</p>
+<h3>2．頭痛日数別の仕事への影響</h3>
+<ul>
+<li>Matsumori et al., OVERCOME (Japan) Study, Neurology and Therapy, 2022;11:205–222, Fig. 3<br><a href="https://doi.org/10.1007/s40120-021-00305-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s40120-021-00305-9</a></li>
+</ul>
+<p class="note">補足：イーライリリーが参画した2020年の国内Web調査。全回答者17,071人のうち、就労回答者10,936人の自己申告による仕事への影響を紹介しています。</p>
+<h3>3．働く人の見えにくい困難</h3>
+<ul>
+<li>日本イーライリリー「ヘンズツウかるた」監修医師コメント<br><a href="https://www.lilly.com/jp/henzutsu-karuta/" target="_blank" rel="noopener noreferrer">https://www.lilly.com/jp/henzutsu-karuta/</a></li>
+</ul>
+<p class="caution">動画中の人物や具体的な場面は、理解を深めるための架空のイメージです。</p>
+</div></details>
 </div></section>
 <section class="content" aria-labelledby="program-title"><div class="wrap">
 <p class="eyebrow">プログラム（予定）</p><h2 id="program-title">当日、一緒に考えること</h2>
+<p class="program-lead">講義を聞く会ではなく、短い情報提供をきっかけに、参加者同士で事例を共有し、対話しながら学び合う勉強会です。第1部・第2部とも「知る→考える→共有する」の流れで進めます。個人ワークはありません。</p>
 <div class="program-grid">
-<article><p class="eyebrow">知る</p><h3>頭痛が仕事にどう影響するか</h3><p>日本頭痛学会が公開している動画などを手がかりに、頭痛が仕事にどう影響するかを知ります。Facebookなどから集めた声も参考に、発作がある日だけでなく、発作への不安から仕事を引き受けにくくなる場面にも目を向けます。自分や周囲で見聞きしたことを、話せる範囲で共有しましょう。</p></article>
-<article><p class="eyebrow">考える</p><h3>気づいたあと、どう支援するか</h3><p>富士通グループの事例などから、職場での勉強会や、頭痛専門医・相談窓口につなぐ方法を考えます。キャリアコンサルタントだからこそ何ができるかを話し合います。</p></article>
-<article><p class="eyebrow">持ち帰る</p><h3>自分の立場でできる一歩</h3><p>グループで振り返り、相談先や実践の工夫を共有・交換します。管理者、人事・労務、キャリアコンサルタントとして、明日から使える問いや一歩を持ち帰ります。</p></article>
+<article><p class="eyebrow">第1部</p><h3>頭痛が仕事やキャリアに与える影響を知る</h3><ul class="flow" aria-label="進め方"><li>知る</li><li>考える</li><li>共有する</li></ul><p>日本頭痛学会が公開している動画や調査データ、Facebookなどから集めた当事者の声を手がかりに、頭痛が仕事に与える影響を知ります。</p><p>発作による仕事への支障だけでなく、発作への不安から昇進・昇格や新しい役割への挑戦をためらう場面にも目を向けます。自分や周囲で見聞きした事例を共有し、どのような困りごとに気づくことができるかを話し合います。</p></article>
+<article><p class="eyebrow">第2部</p><h3>力を発揮し続けるための支援を考える</h3><ul class="flow" aria-label="進め方"><li>知る</li><li>考える</li><li>共有する</li></ul><p>富士通グループの取り組みなどの職場事例や、治療と仕事の両立を支える制度、環境整備の事例を紹介します。</p><p>「休むか働くか」の二択ではなく、休息して再び活動に戻るという選択肢も含め、参加者自身が見聞きした支援事例を共有します。本人の希望を尊重しながら、職場への働きかけや専門職との連携など、キャリアコンサルタントとしてできる支援を一緒に考えます。</p></article>
+<article><p class="eyebrow">振り返り</p><h3>学びを共有し、持ち帰る</h3><p>グループでの振り返りや情報交換を通じて、新たな気づきや、それぞれの立場で取り組めることを共有します。</p></article>
 </div></div></section>
 <section class="content" aria-labelledby="details-title"><div class="wrap details">
 <div><p class="eyebrow">開催概要案</p><h2 id="details-title">対象と開催情報</h2><p>キャリアコンサルタントを中心に、仕事と治療の両立支援に関心のある方を想定しています。ご自身の頭痛や治療経験を必ず話す必要はありません。</p></div>
